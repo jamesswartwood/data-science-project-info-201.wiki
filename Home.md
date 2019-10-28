@@ -1,4 +1,6 @@
-## _Project Name Here_
+## _Uber vs. Taxi_
+
+#### Project: UvT
 
 ### James, Jayr, Jeffrey and Donald
 
@@ -8,4 +10,13 @@
 ##### Autumn 2019
 
 ### **1.0 Introduction**
-1. Problem Situation: 
+1. Pricing on Uber rides vs Taxi rides.
+2. Which is more affordable?
+
+### **2.0 Research Questions**
+1. Which ride service is more "economic"?
+2. Where does it become "cheaper" to use an Uber vs a Taxi (or vice versa). For example, after a certain distance, which one is cheaper?
+
+
+### **3.0 Possible Data Sets**
+1. 
