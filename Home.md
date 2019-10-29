@@ -18,4 +18,4 @@
 
 
 ### **3.0 Possible Data Sets**
-1. [Weather](data/weather.csv)
+1. [Weather](https://github.com/jamesswartwood/data-science-project-info-201/blob/master/data/weather.csv)
