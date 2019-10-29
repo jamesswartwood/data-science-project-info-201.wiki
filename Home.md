@@ -1,6 +1,6 @@
-## _Uber vs. Taxi_
+## _Global Warming_
 
-#### Project: UvT
+#### Project: GW
 
 ### James, Jayr, Jeffrey and Donald
 
@@ -10,13 +10,11 @@
 ##### Autumn 2019
 
 ### **1.0 Introduction**
-1.1 **Problem Situation** The general
-1.2 Which is more affordable?
-1.3
-1.4
+1.1 **Problem Situation** Is global warming a terrible thing?
+1.2 How has global warming affected the Earth and humans?
 ### **2.0 Research Questions**
-1. Which ride service is more "economic"?
-2. Where does it become "cheaper" to use an Uber vs Lyft (or vice versa). For example, after a certain distance, which one is cheaper?
+1. What has changed because of global warming?
+2. What CAN change because of global warming?
 
 
 ### **3.0 Possible Data Sets**
