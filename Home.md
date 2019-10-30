@@ -1,3 +1,5 @@
+
+***
 ## _Global Warming_
 
 #### Project: GW
@@ -11,8 +13,11 @@
 
 ### **Introduction**
 1.1 **Problem Situation** Is global warming a terrible thing?
+
 1.2 How has global warming affected the Earth and humans?
+
 1.3 Global warming is trapping more heat on the planet causing ice caps to melt, raising sea levels, which can pose risks to nature.
+
 1.4 We will analyze data and figure out where most of the global warming is being caused and why.
 ### **Research Questions**
 1. What has changed because of global warming?
@@ -43,3 +48,4 @@ d) We will look over each others work while communicating what is being changed 
 ### **Questions for Teaching Teams**
 
 ### **References**
+***
