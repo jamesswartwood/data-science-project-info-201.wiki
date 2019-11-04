@@ -29,7 +29,7 @@
 2. [CO2 Emissions](https://www.kaggle.com/catamount11/who-is-resposible-for-global-warming#API_EN.ATM.CO2E.PC_DS2_en_csv_v2_10576797.csv)
 ### **Information Visualizations**
 1. A plot of a scatter graph with sea level against time, then plotting a line of regression to show the relationship between the sea level against time. The trend in sea level would represent the issue of melting ice, which is a symptom of global warming.
-2.
+2. [CO2 & Temperature](images/CO2_Temp.png "CO2 & Temperature")
 ### **Teamwork Commitments**
 a) Meet up at least once a week, preferably more. (i.e. Tuesday at 2:30-4:30)
 
