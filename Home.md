@@ -18,7 +18,7 @@
 
 1.3 **Why does it matter** Global warming is a serious issue that requires our immediate attention.  Global warming is trapping more heat on the planet causing ice caps to melt, rising sea levels, which can pose risks to nature. This would cause a butterfly to occur, in which a chain of events would undergo that changes the ecosystem and create negative consequences to us humans. We wish the environment to be sustainable, making the world a better place for us and for our descendants.
 
-1.4 **How will it be addressed?** We will analyze data and figure out where most of the global warming is being caused and why.
+1.4 **How will it be addressed?** We will analyze the data and figure out where most of the global warming is being caused and why.
 ### **Research Questions**
 1. What has changed because of global warming?
 2. What CAN change because of global warming?
