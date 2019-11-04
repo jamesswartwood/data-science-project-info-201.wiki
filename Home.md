@@ -25,8 +25,8 @@
 
 
 ### **Possible Data Sets**
-1. [Weather](https://github.com/jamesswartwood/data-science-project-info-201/blob/master/data/weather.csv) **_add information here_**
-2. 
+1. [Global Land Temperatures](https://www.kaggle.com/berkeleyearth/climate-change-earth-surface-temperature-data#GlobalLandTemperaturesByCountry.csv)
+2. [CO2 Emissions](https://www.kaggle.com/catamount11/who-is-resposible-for-global-warming#API_EN.ATM.CO2E.PC_DS2_en_csv_v2_10576797.csv)
 ### **Information Visualizations**
 1. A plot of a scatter graph with sea level against time, then plotting a line of regression to show the relationship between the sea level against time. The trend in sea level would represent the issue of melting ice, which is a symptom of global warming.
 2.
