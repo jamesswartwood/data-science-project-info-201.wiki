@@ -20,8 +20,8 @@
 
 1.4 **How will it be addressed?** We will analyze the data and figure out where most of the global warming is being caused and why.
 ### **Research Questions**
-1. What has changed because of global warming?
-2. What CAN change because of global warming?
+1. Has global warming become more apparent in recent years?
+2. Is global warming a natural phenomenon or due to human advancement?
 
 
 ### **Possible Data Sets**
