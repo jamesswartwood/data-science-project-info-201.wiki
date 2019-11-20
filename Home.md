@@ -88,7 +88,6 @@ d) We will look over each other's work while communicating what is being changed
 
 ### **Questions for Teaching Teams**
 
-### **References**
 ***
 
 
