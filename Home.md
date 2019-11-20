@@ -61,7 +61,7 @@ Donald: I learned in deeper depth on how to use shiny, leaflet, ggplot as well a
 The cards give me inspirations throughout the projects, such as the card of Environmental Sustainability led us to come up with the final topic of Global Warming. More importantly, the cards helped us with coming up a simplistic and sophisticated research question. The nice aesthetics of the cards also influenced us to design the data visualizations of graphs as well as the shiny website to have nice aesthetics as well.
 
 ***
-#P1:
+# P1:
 
 ### **Possible Data Sets**
 1. [Global Land Temperatures](https://www.kaggle.com/berkeleyearth/climate-change-earth-surface-temperature-data#GlobalLandTemperaturesByCountry.csv)
